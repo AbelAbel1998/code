@@ -1,0 +1,27 @@
+body{
+    margin: auto;
+    font-family: serif;
+}
+.boite{
+    width: 50%;
+    height: 400px;
+    border: 1px solid black;
+    margin: auto;
+    text-align: center;
+    margin-top: 150px;
+    background-image: linear-gradient(rgb(240, 240, 23), rgba(0, 0, 0, 0.5)),url("image guali/netflix.jpg");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    box-shadow: 10px 10px 10px black;
+    border-radius: 10px;
+}
+.boite:hover{
+    transform: scale(1.1);
+    transition: 0.5s ease;
+}
+.boite1{
+    
+}

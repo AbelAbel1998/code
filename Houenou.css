@@ -1,0 +1,35 @@
+body{
+    background-color: #fff;
+}
+.titre-principal {
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: underline; 
+}
+.introduction{
+    font-style: italic;
+}
+#ingredients{
+    color: aqua;
+    text-decoration: underline;
+}
+.liste-ingredients{
+    list-style-type: square;
+    color: darkorange;
+}
+.liste-ingredients1{
+    list-style-type: armenian;
+    color: antiquewhite;
+}
+.etape{
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid saddlebrown;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+
+
+
+
+

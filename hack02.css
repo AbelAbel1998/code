@@ -1,0 +1,26 @@
+body{
+    background-color: aqua
+}
+.boite-principal{
+    background-color: blue;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    
+    box-shadow: 10px 10px 5px;
+    background: linear-gradient(135deg, hwb(0 15% 9%), #ccc);
+    cursor: pointer;
+    margin: 250px;
+}
+.boite-principal:hover
+    box-shadow: 15px 15px 10px rgba(red, green, blue, alpha);
+    transform: translateY(10px) ;
+    transition: all 0.5s ease ; 
+
+    
+   
+    
+
+
